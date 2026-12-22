@@ -46,9 +46,10 @@ fails is retried once, then the application is `failed` and nothing is offered f
   comes from the job record, never from a model answer.
 - Typing `yes` issues an approval signed with a random key that exists only in that process. It is
   bound to a SHA-256 fingerprint of the content, works once and expires after 10 minutes.
-- If the content changes after the preview, the send is refused and you are asked again.
+- If the content changes after the preview, the send is refused and needs a new approval.
 - Without an interactive terminal (a pipe, cron, CI) the answer is always no.
-- Control and invisible characters are stripped, so text cannot be hidden in the preview.
+- Control and invisible characters are stripped, so text cannot be hidden in the preview or
+  in the printed history.
 - Only `sender.py` calls the outbox. A test fails if another module does.
 
 Each of these has a test in [`tests/test_approval.py`](tests/test_approval.py),
@@ -110,7 +111,7 @@ experience. **No results are published yet**; the runner writes `evals/results.m
 - **A second model call checks the first**, and a few deterministic checks back it up, because the
   reviewer can be wrong too.
 - **Fail closed.** A malformed answer, a refusal or an expired approval ends in "not sent".
-- **No framework.** The routing is about 40 lines; a framework would hide what I want to show.
+- **No framework.** The routing is one short file; a framework would hide what I want to show.
 
 ## Limitations
 

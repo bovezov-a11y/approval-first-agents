@@ -55,4 +55,5 @@ class Application:
 
     def move(self, status: Status, note: str = "") -> None:
         self.status = status
+        note = "".join(c for c in note if c.isprintable())  # notes come from models
         self.history.append(f"{status.value}: {note}" if note else status.value)

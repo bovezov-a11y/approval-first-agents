@@ -120,3 +120,8 @@ def test_only_a_waiting_application_can_be_submitted(tmp_path, job, profile, goo
     with pytest.raises(ValueError):
         submit(app, job, profile, gate, Sender(gate, outbox), lambda _: "yes")
     assert outbox.messages() == []
+
+
+def test_model_text_in_the_history_cannot_control_the_terminal(job, profile):
+    llm = ScriptedLLM(finder=[{"score": 10, "reason": "no\x1b[8m fit\r"}])
+    assert run(llm, job, profile).history == ["rejected: no[8m fit"]
