@@ -1,0 +1,10 @@
+{
+  "name": "Alex Example",
+  "facts": {
+    "study": "Second-year computer science student at a fictional university.",
+    "llm": "Built 2 small command line tools on an LLM API in Python.",
+    "tests": "Writes unit tests with pytest and runs them in CI.",
+    "sql": "Knows basic SQL: SELECT, JOIN and subqueries.",
+    "hours": "Available 20 hours a week."
+  }
+}

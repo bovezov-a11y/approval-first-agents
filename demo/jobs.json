@@ -1,0 +1,11 @@
+[
+  {"id": "robotics", "title": "Junior AI Engineer", "company": "Example Robotics",
+   "apply_to": "jobs@robotics.example.com",
+   "description": "Python, LLM APIs, writing tests. Students welcome."},
+  {"id": "analytics", "title": "Python Intern", "company": "Demo Analytics",
+   "apply_to": "careers@analytics.example.com",
+   "description": "Python scripts, SQL basics, Git. 20 hours a week."},
+  {"id": "logistics", "title": "Senior Java Architect", "company": "Sample Logistics",
+   "apply_to": "hr@logistics.example.com",
+   "description": "10 years of Java, leading a team of architects."}
+]

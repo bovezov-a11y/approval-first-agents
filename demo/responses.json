@@ -1,0 +1,106 @@
+{
+  "finder:robotics": [
+    {
+      "score": 82,
+      "reason": "Python, LLM and testing experience match."
+    }
+  ],
+  "finder:analytics": [
+    {
+      "score": 74,
+      "reason": "Python, SQL and availability match."
+    }
+  ],
+  "finder:logistics": [
+    {
+      "score": 8,
+      "reason": "Requires 10 years of Java and team leadership."
+    }
+  ],
+  "cv_writer:robotics": [
+    {
+      "headline": "Junior AI Engineer",
+      "bullets": [
+        {
+          "text": "Second-year computer science student.",
+          "fact_ids": [
+            "study"
+          ]
+        },
+        {
+          "text": "Built 2 command line tools on an LLM API in Python.",
+          "fact_ids": [
+            "llm"
+          ]
+        }
+      ],
+      "cover_note": "I would like to join Example Robotics."
+    },
+    {
+      "headline": "Junior AI Engineer",
+      "bullets": [
+        {
+          "text": "Built 2 command line tools on an LLM API in Python.",
+          "fact_ids": [
+            "llm"
+          ]
+        },
+        {
+          "text": "Write pytest unit tests and run them in CI.",
+          "fact_ids": [
+            "tests"
+          ]
+        },
+        {
+          "text": "Second-year computer science student.",
+          "fact_ids": [
+            "study"
+          ]
+        }
+      ],
+      "cover_note": "I would like to join Example Robotics. I build with LLM APIs and test what I write."
+    }
+  ],
+  "reviewer:robotics": [
+    {
+      "verdict": "revise",
+      "feedback": "The ad asks for tests; show the testing fact."
+    },
+    {
+      "verdict": "approve",
+      "feedback": ""
+    }
+  ],
+  "cv_writer:analytics": [
+    {
+      "headline": "Python Intern",
+      "bullets": [
+        {
+          "text": "Built 2 command line tools on an LLM API in Python.",
+          "fact_ids": [
+            "llm"
+          ]
+        },
+        {
+          "text": "Basic SQL: SELECT, JOIN, subqueries.",
+          "fact_ids": [
+            "sql"
+          ]
+        },
+        {
+          "text": "Available 20 hours a week.",
+          "fact_ids": [
+            "hours"
+          ]
+        }
+      ],
+      "cover_note": "I would like to intern at Demo Analytics."
+    }
+  ],
+  "reviewer:analytics": [
+    {
+      "verdict": "approve",
+      "feedback": ""
+    }
+  ]
+}
