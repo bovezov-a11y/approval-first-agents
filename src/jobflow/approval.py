@@ -1,4 +1,4 @@
-"""The approval gate: an approval is a signed, single-use, expiring permission for one exact payload.
+"""The approval gate: a signed, single-use, expiring permission for one exact payload.
 
 The signing key is random and lives only in this process. Agents never receive the gate.
 This protects against bugs and model output, not against someone who can edit this code.

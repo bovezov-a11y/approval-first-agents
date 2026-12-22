@@ -23,7 +23,9 @@ def test_sends_exactly_what_was_approved(setup):
     assert outbox.messages() == [PAYLOAD]
 
 
-@pytest.mark.parametrize("answer", ["", "no", "y", "ok", "yes but not now", "yes, don't send", "YESS"])
+@pytest.mark.parametrize(
+    "answer", ["", "no", "y", "ok", "yes but not now", "yes, don't send", "YESS"]
+)
 def test_anything_but_a_plain_yes_is_a_no(setup, answer):
     gate, _, _ = setup
     assert gate.request(PAYLOAD, lambda _: answer) is None
